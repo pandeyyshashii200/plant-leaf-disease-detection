@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+
+# Datasets and trained model artifacts (keep large/private files out of Git)
+plantvillage/
+dataset/
+data/
+*.keras
+*.h5
+*.weights.h5
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
